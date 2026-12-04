@@ -64,7 +64,7 @@ Si la persona falleció, estos derechos los ejercen sus sucesores o herederos (a
 | Resultado | Si le dan la razón, ordenan suprimir, corregir o completar sus datos, o impedir que se compartan | art. 26 |
 | Multas | Faltas leves: hasta 5 salarios base. Graves: de 5 a 20. Gravísimas: de 15 a 30 | art. 28 |
 
-Cómo presentar la denuncia, paso a paso: sección 4 (próximamente).
+Cómo presentar la denuncia, paso a paso: [sección 4](04-denuncia-prodhab.md).
 
 ## 📚 Fuentes
 
