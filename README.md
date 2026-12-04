@@ -12,11 +12,13 @@ Existen buenas guías de privacidad en inglés, pero casi todas piensan en Estad
 | # | Sección | Estado |
 |---|---|---|
 | 1 | [⚖️ Sus derechos sobre sus datos personales](01-sus-derechos.md) | ✅ |
-| 2 | 📨 Plantillas: [solicitud de acceso](plantillas/01-solicitud-de-acceso.md) · corrección · eliminación · oposición a publicidad | 🟡 1 de 4 |
-| 3 | 💳 Burós de crédito: cómo pedir y corregir su reporte | 🔜 |
-| 4 | 🏛️ Cómo presentar una denuncia ante la Prodhab, paso a paso | 🔜 |
+| 2 | 📨 Plantillas: [solicitud de acceso](plantillas/01-solicitud-de-acceso.md) · [corrección](plantillas/02-solicitud-de-correccion.md) · [eliminación](plantillas/03-solicitud-de-eliminacion.md) · [revocar publicidad](plantillas/04-revocar-consentimiento-publicidad.md) | ✅ |
+| 3 | 💳 [Burós de crédito: cómo pedir y corregir su reporte](03-buros-de-credito.md) | ✅ |
+| 4 | 🏛️ [Cómo denunciar ante la Prodhab](04-denuncia-prodhab.md) | 🟡 |
 | 5 | 🎣 Estafas comunes en Costa Rica: SINPE, WhatsApp, llamadas "del banco" | 🔜 |
 | 6 | 📱 Lo básico: teléfono, navegador, contraseñas y 2FA | 🔜 |
+
+Plan completo: [ESQUEMA.md](ESQUEMA.md).
 
 ## 🚀 Empiece aquí
 

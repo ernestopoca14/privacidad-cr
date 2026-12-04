@@ -48,7 +48,7 @@ Atentamente,
 ## Si no responden en 5 días hábiles
 
 1. Envíe un **recordatorio** respondiendo a su propio correo (así queda en el mismo hilo).
-2. Si siguen sin responder, puede presentar una **denuncia ante la Prodhab** (art. 24). La guía paso a paso está en la sección 4 (próximamente).
+2. Si siguen sin responder, puede presentar una **denuncia ante la Prodhab** (art. 24). Vea la [sección 4](../04-denuncia-prodhab.md).
 
 ---
 
